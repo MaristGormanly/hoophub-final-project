@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HoopHub</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <h1>HoopHub</h1>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/login">Login</a>
+        <a href="/signup">Sign Up</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>The social platform for hoopers.</h2>
+      <p>Share runs, highlights, takes, and training progress.</p>
+      <div class="hero-buttons">
+        <a href="/signup" class="btn primary">Join Now</a>
+        <a href="/login" class="btn secondary">Log In</a>
+      </div>
+    </section>
+
+    <section class="login-section">
+      <h3>Choose a User</h3>
+      <div id="userList"></div>
+      <h3 id="welcomeMessage"></h3>
+    </section>
+
+    <section class="feed-section">
+      <h3>Create a Post</h3>
+
+      <form id="postForm" class="post-form">
+        <input type="text" id="postTitle" placeholder="Post title" required />
+        <textarea id="postBody" placeholder="Write your post..." required></textarea>
+        <input type="text" id="postAuthor" placeholder="Your name" required />
+        <button type="submit" class="btn primary">Post</button>
+      </form>
+
+      <h3>Trending Posts</h3>
+
+      <div class="filter-buttons">
+        <button id="allBtn">All</button>
+        <button id="runBtn">Runs</button>
+        <button id="gearBtn">Gear</button>
+      </div>
+
+      <div id="feed"></div>
+    </section>
+  </main>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

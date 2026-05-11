@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+.site-header {
+  background-color: #111827;
+  padding: 24px 48px;
+  border-bottom: 1px solid #334155;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav h1 {
+  margin: 0;
+  font-size: 38px;
+}
+
+.nav-links a {
+  color: #f8fafc;
+  margin-left: 24px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px 48px;
+}
+
+.hero h2 {
+  font-size: 44px;
+}
+
+.hero p {
+  color: #cbd5e1;
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 22px;
+  border-radius: 10px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.primary {
+  background-color: #22c55e;
+  color: #0f172a;
+}
+
+.secondary {
+  background-color: transparent;
+  color: #f8fafc;
+  border: 1px solid #94a3b8;
+}
+
+.login-section {
+  text-align: center;
+  padding: 30px;
+}
+
+.user-button {
+  margin: 8px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.feed-section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px;
+  text-align: center;
+}
+
+.post-form {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.post-form input,
+.post-form textarea {
+  padding: 10px;
+  font-size: 16px;
+}
+
+.filter-buttons button {
+  margin: 8px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.post-card {
+  background-color: #1e293b;
+  padding: 24px;
+  margin-bottom: 20px;
+  border-radius: 14px;
+  border: 1px solid #334155;
+  text-align: left;
+}
+
+.post-card p {
+  color: #cbd5e1;
+}
